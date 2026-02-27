@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:src="@drawable/movie_logo"
+        android:contentDescription="App Logo"
+        android:layout_width="140dp"
+        android:layout_height="140dp"
+        android:layout_marginBottom="32dp" />
+
+    <TextView
+        android:id="@+id/tvAppTitle"
+        android:text="Movie Recommendation App"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="40dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <Button
+        android:id="@+id/btnGoogleSignIn"
+        android:text="Continue with Google"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#DB4437"
+        android:drawableStart="@android:drawable/ic_dialog_email"
+        android:drawablePadding="8dp"
+        android:padding="12dp"
+        android:elevation="6dp"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        android:background="@drawable/btn_rounded_red" />
+
+
+    <Button
+        android:id="@+id/btnSkip"
+        android:text="Skip Sign-In"
+        android:textAllCaps="false"
+        android:textColor="#212121"
+        android:elevation="6dp"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:background="@drawable/btn_rounded_white" />
+
+</LinearLayout>

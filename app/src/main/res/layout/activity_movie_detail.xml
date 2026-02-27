@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="240dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="6dp">
+
+            <ImageView
+                android:id="@+id/imgMovieDetail"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"
+                android:contentDescription="Movie Poster"
+                android:background="@drawable/poster_bg" />
+        </androidx.cardview.widget.CardView>
+
+
+        <TextView
+            android:id="@+id/tvTitleDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Movie Title"
+            android:textColor="#FFFFFF"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp" />
+
+
+        <TextView
+            android:id="@+id/tvCastDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Cast: N/A"
+            android:textColor="#BBBBBB"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp" />
+
+
+        <TextView
+            android:id="@+id/tvRatingDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rating:  4.5"
+            android:textColor="#FFD700"
+            android:textStyle="bold"
+            android:layout_marginTop="8dp" />
+
+
+        <RatingBar
+            android:id="@+id/ratingBarDetail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:stepSize="0.5"
+            android:numStars="5"
+            android:rating="0"
+            android:layout_marginTop="6dp"
+            android:layout_marginBottom="6dp"
+            style="?android:attr/ratingBarStyleSmall" />
+
+
+        <TextView
+            android:id="@+id/tvDescriptionDetail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Movie description here..."
+            android:textColor="#E0E0E0"
+            android:textSize="15sp"
+            android:layout_marginTop="8dp"
+            android:lineSpacingExtra="2dp" />
+
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_marginTop="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:weightSum="3">
+
+            <Button
+                android:id="@+id/btnCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="View Category"
+                android:backgroundTint="#9C27B0"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="10dp"
+                android:textSize="16sp" />
+
+
+            <Button
+                android:id="@+id/btnTrailerDetail"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="48dp"
+                android:text="Watch Trailer"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#2196F3"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnShareDetail"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="48dp"
+                android:text="Share"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#4CAF50"
+                android:layout_marginStart="6dp"
+                android:layout_marginEnd="6dp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnAddWatchlistDetail"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="48dp"
+                android:text="Add to Watchlist"
+                android:textColor="@android:color/white"
+                android:backgroundTint="#FF9800"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>

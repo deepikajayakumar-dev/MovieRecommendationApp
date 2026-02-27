@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="160dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Poster frame -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M3,3h18v18h-18z" />
+
+    <!-- Movie symbol: a small triangle (like a play icon) -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M9,8l7,4l-7,4z" />
+
+    <!-- Decorative bottom bar -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M3,19h18v2h-18z" />
+</vector>

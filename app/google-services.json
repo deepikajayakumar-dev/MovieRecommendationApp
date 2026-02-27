@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "816038773981",
+    "project_id": "movie-1cb4a",
+    "storage_bucket": "movie-1cb4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:816038773981:android:1d7cfef738b41cd62a8734",
+        "android_client_info": {
+          "package_name": "com.example.movie"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "816038773981-pf5dbeeij1a10ai22u0bb9tr55aienl4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.movie",
+            "certificate_hash": "0b5b5c0c137e5d09f41e0ce4767088466223e5c2"
+          }
+        },
+        {
+          "client_id": "816038773981-2tblaf7glcgn4beiavqjt38ntt50orc6.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwqHMKtrPHyAHQYIpCCzuV48y-rldOyQU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "816038773981-2tblaf7glcgn4beiavqjt38ntt50orc6.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
